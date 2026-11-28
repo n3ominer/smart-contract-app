@@ -25,3 +25,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  # Les ABI sont chargees a l'execution via rootBundle : elles doivent etre declarees ici.
+  assets:
+    - assets/abi/election.json
+    - assets/abi/cagnotte.json
