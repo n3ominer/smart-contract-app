@@ -9,7 +9,7 @@
 ///     l'utilisateur (MetaMask / WalletConnect), l'app ne voit jamais la cle.
 class BlockchainConfig {
   /// URL du noeud RPC Sepolia (Infura, Alchemy, ou un noeud public).
-  /// Exemple : https://sepolia.infura.io/v3/<votre_cle>
+  /// Exemple : `https://sepolia.infura.io/v3/VOTRE_CLE`
   static const String rpcUrl = 'https://sepolia.infura.io/v3/VOTRE_CLE_INFURA';
 
   /// Identifiant de chaine. 11155111 = Sepolia.
