@@ -1,0 +1,27 @@
+name: tp_blockchain
+description: "TP Blockchain - app Flutter d'interaction avec 2 smart contracts Sepolia (ElectionDelegue + Cagnotte)."
+# Empeche une publication accidentelle sur pub.dev.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Blockchain ---
+  # web3dart : encodage/decodage ABI, signature et envoi des transactions.
+  web3dart: ^2.7.3
+  # http : client HTTP utilise par web3dart pour parler au noeud RPC (Infura/Alchemy).
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
